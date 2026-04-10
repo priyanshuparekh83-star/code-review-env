@@ -1,0 +1,20 @@
+name: CodeReviewEnv
+version: 0.1.0
+description: "An environment where an AI agent performs real-world code review and bug fixing."
+
+spec_version: v1
+
+environment:
+  server:
+    command: "uvicorn server:app --host 0.0.0.0 --port 7860"
+    port: 7860
+
+api:
+  reset: /reset
+  step: /step
+  state: /state
+
+tasks:
+  - name: easy
+  - name: medium
+  - name: hard
